@@ -1,0 +1,22 @@
+repos:
+  - repo: local
+    hooks:
+      - id: mypy
+        name: mypy
+        entry: uv run --directory lab_02 --locked --no-editable mypy src tests benchmarks
+        language: system
+        pass_filenames: false
+      - id: ruff-check
+        name: Ruff
+        entry: uv run --project lab_02 --locked --no-editable ruff check
+        language: system
+        types: [python]
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: check-yaml
+      - id: check-toml
+      - id: check-json
+      - id: end-of-file-fixer
+      - id: trailing-whitespace
+      - id: check-added-large-files

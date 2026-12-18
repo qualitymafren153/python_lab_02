@@ -1,0 +1,8 @@
+{"timestamp": "2026-10-20T13:02:00+03:00", "level": "ERROR", "source": "api", "message": "Нет ответа, повтор"}
+{"timestamp": "2026-10-20T10:00:00Z", "level": "INFO", "source": "веб", "message": "Сервис запущен"}
+{"timestamp": "2026-10-20T10:04:00Z", "level": "CRITICAL", "source": "база", "message": "Нет места"}
+{"timestamp": "2026-10-20T10:01:00Z", "level": "WARNING", "source": "веб", "message": "Высокая нагрузка"}
+{"timestamp": "2026-10-20T10:03:00Z", "level": "ERROR", "source": "база", "message": "Таймаут"}
+{"timestamp": "2026-10-20T10:05:00Z", "level": "DEBUG", "source": "api", "message": ""}
+{"timestamp":
+{"timestamp": "2026-10-20T10:06:00Z", "level": "ERROR", "source": "веб", "message": "Статус \"503\""}
